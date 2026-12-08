@@ -77,6 +77,8 @@ def extract(path: Path) -> Post:
             post.banners += 1
         elif l.startswith("☎"):
             post.phone_lines += PHONE in l
+        elif re.fullmatch(r"[\s\-=+|:]+", l):
+            continue  # 표 테두리 줄(pandoc plain)
         else:
             post.paras.append(l)
     if not post.keyword:

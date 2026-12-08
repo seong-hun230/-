@@ -1,0 +1,35 @@
+{
+ "phone": "1666-0992",
+ "label": "상담/방문예약",
+ "banners": [
+  {
+   "name": "p6_banner_01_특별할인공급",
+   "style": "photo",
+   "eyebrow": "대전 트램 기다리는 동안 · 씨엘리오 스위첸",
+   "title": "*특별할인공급* 진행 중",
+   "sub": "1호선 용문역 도보 3분 · 준공 신축",
+   "cta_hint": "터치하면 바로 연결"
+  },
+  {
+   "name": "p6_banner_02_역세권",
+   "style": "navy",
+   "eyebrow": "지금 운행 중인 1호선",
+   "title": "걸어서 3분\n*용문역 신축*",
+   "sub": "남은 호실과 조건을 전화로 안내"
+  },
+  {
+   "name": "p6_banner_03_현장확인",
+   "style": "navy",
+   "eyebrow": "계획보다 지금 보이는 것",
+   "title": "역까지 거리\n*직접 확인*",
+   "sub": "방문 예약으로 현장을 보세요"
+  },
+  {
+   "name": "p6_banner_04_마무리",
+   "style": "photo",
+   "eyebrow": "대전 트램 · 특별할인공급",
+   "big_number": true,
+   "sub": "방문 위치는 예약하실 때 안내해 드립니다"
+  }
+ ]
+}
