@@ -1,0 +1,10 @@
+{
+ "phone": "1666-0992",
+ "label": "상담/방문예약",
+ "banners": [
+  {"name": "p7_banner_01_특별할인공급", "style": "photo", "eyebrow": "대전 용문역 · 씨엘리오 스위첸", "title": "*특별할인공급* 진행 중", "sub": "2025년 12월 준공 신축 59㎡", "cta_hint": "터치하면 바로 연결"},
+  {"name": "p7_banner_02_월세수요", "style": "navy", "eyebrow": "2027년 월세 공제 한도 확대", "title": "실거주·임대용\n*맞는 타입은?*", "sub": "59㎡ 타입별 남은 호실 안내"},
+  {"name": "p7_banner_03_상황별상담", "style": "navy", "eyebrow": "무주택 · 1주택 · 다주택", "title": "내 상황이면\n*언제가 좋을까?*", "sub": "취득 시기부터 전화로 확인하세요"},
+  {"name": "p7_banner_04_마무리", "style": "photo", "eyebrow": "2027 부동산 세금 · 특별할인공급", "big_number": true, "sub": "방문 위치는 예약하실 때 안내해 드립니다"}
+ ]
+}
