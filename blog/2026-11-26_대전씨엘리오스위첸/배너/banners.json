@@ -1,0 +1,10 @@
+{
+ "phone": "1666-0992",
+ "label": "상담/방문예약",
+ "banners": [
+  {"name": "p1_banner_01_특별할인공급", "style": "photo", "eyebrow": "대전 씨엘리오 스위첸", "title": "*특별할인공급* 진행 중", "sub": "용문역 도보 3분 · 준공 신축 59㎡", "cta_hint": "터치하면 바로 연결"},
+  {"name": "p1_banner_02_59타입", "style": "navy", "eyebrow": "방 2개 · 드레스룸 · 세탁실", "title": "우리 집에 맞는\n*59㎡ 타입은?*", "sub": "남은 호실을 전화로 안내합니다"},
+  {"name": "p1_banner_03_세금질문", "style": "navy", "eyebrow": "집이 한 채 있다면", "title": "하나 더 사도\n*괜찮을까?*", "sub": "특례 대상 호실부터 확인하세요"},
+  {"name": "p1_banner_04_마무리", "style": "photo", "eyebrow": "역에서 내려 3분, 직접 걸어 보세요", "big_number": true, "sub": "방문 위치는 예약하실 때 안내해 드립니다"}
+ ]
+}
